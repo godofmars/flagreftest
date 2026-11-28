@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5ed">
-  <title>裁判规则DEMO · FLAG / OFFICIAL</title>
+  <title>腰旗橄榄球裁判规则测验 · FLAG / OFFICIAL</title>
   <style>
     :root {
       color-scheme: light;
@@ -82,14 +82,17 @@
       .intro { font-size: 14px; }
       .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
       .rule-card { height: 142px; }
+      .rule-card.is-flipped { height: 270px; }
       .face { padding: 14px; }
       .rule-name { font-size: 14px; }
       .back-title { font-size: 14px; }
-      .details div { grid-template-columns: 82px minmax(0, 1fr); gap: 5px; }
+      .details { gap: 7px; }
+      .details div { grid-template-columns: 1fr; gap: 1px; align-items: start; }
+      .details dt { font-size: 10px; }
       .details dd { font-size: 12px; }
       .footer { flex-direction: column; }
     }
-    @media (max-width: 350px) { .grid { grid-template-columns: 1fr; } .rule-card { height: 112px; } }
+    @media (max-width: 350px) { .grid { grid-template-columns: 1fr; } .rule-card { height: 132px; } .rule-card.is-flipped { height: 280px; } }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
   </style>
 </head>
@@ -103,7 +106,7 @@
     <div class="accent" aria-hidden="true"></div>
     <section class="heading-row" aria-labelledby="page-title">
       <div>
-        <h1 id="page-title">裁判规则DEMO</h1>
+        <h1 id="page-title">腰旗橄榄球裁判规则测验</h1>
         <p class="intro">每次开始都会重新打乱全部规则。点击卡片，翻看判罚方式、罚码数、裁判手势代码与执行点。</p>
         <div class="summary">
           <span class="count" id="rule-count">28 条规则</span>
